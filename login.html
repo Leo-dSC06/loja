@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" lang="pt-br">
+  <title>Login - Loja do Leleco</title>
+  <link rel="stylesheet" type="text/CSS" href="../Leleco/estilo.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-..." crossorigin="anonymous">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="item">
+        <img src="../Leleco/img/golem.png" width="140px" height="140px">
+      </div>
+      <div class="item">
+        <h2>Loja do Leleco</h2>
+      </div>
+      <div class="item">
+      </div>
+    </div>
+  </header>
+
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-light bg-">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+        aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="../Leleco/index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="../Leleco/sobre.html">Sobre nós</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Leleco/produtos.html">Produtos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--Formulário de Login-->
+  <main id="mainCadastro">
+    <h1>Login</h1>
+    
+    <div id="mensagem-erro" class="alert alert-danger" style="display: none; max-width: 500px; margin: 20px auto;">
+      <!-- Mensagem de erro aparece aqui -->
+    </div>
+
+    <form method="post" action="PHP/processa_login.php" class="row g-3" style="max-width: 500px; margin: 0 auto;">
+      
+      <div class="col-12">
+        <label for="email" class="form-label">E-mail:</label>
+        <input type="email" class="form-control" id="email" name="email" required>
+      </div>
+      
+      <div class="col-12">
+        <label for="senha" class="form-label">Senha:</label>
+        <input type="password" class="form-control" id="senha" name="senha" required>
+      </div>
+
+      <div class="col-12">
+        <button type="submit" class="btn btn-success w-100">Entrar</button>
+      </div>
+
+      <div class="col-12 text-center">
+        <p>Ainda não tem conta? <a href="../Leleco/cadastro.html">Cadastre-se aqui</a></p>
+      </div>
+
+    </form>
+  </main>
+
+  <!--Rodapé-->
+  <footer>
+    <div class="container">
+      <div class="item2">
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          <li><a href="../Leleco/faq.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px;">FAQ</a>
+          </li>
+          <li><a href="../Leleco/contato.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px">Contato</a>
+          </li>
+          <li><a href="../Leleco/politicas.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px">Políticas de Troca</a></li>
+        </ul>
+      </div>
+      </div>
+
+      <!--Redes Sociais-->
+      <div class="item2">
+        <h2>Siga-nos nas redes sociais: </h2>
+        <a href="https://www.facebook.com/"><img src="../Leleco/img/facebook.svg"
+            width="40px"></a>
+        <a href="https://www.instagram.com/"><img src="../Leleco/img/instagram.svg" width="40px"
+            height="40px"></a>
+        <a href="https://www.linkedin.com"><img src="../Leleco/img/linkedin.svg" width="40px"
+            height="40px"></a>
+        <br>
+        <br>
+        <br>
+        <br>
+        <small>&copy; 2026. Todos os direitos reservados</small>
+      </div>
+
+      <!--Mapa-->
+      <div class="item2">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d513.4101869991802!2d-51.21899947450495!3d-30.04264432072676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951978567f17f28d%3A0x2c2c5272bacf4d3a!2sSenac%20Tech!5e0!3m2!1spt-BR!2sbr!4v1770689030357!5m2!1spt-BR!2sbr" width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <!--Scripts Bootstrap-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <script>
+    // Verificar se há mensagem de erro na URL
+    window.addEventListener('DOMContentLoaded', function() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const erro = urlParams.get('erro');
+      const mensagemDiv = document.getElementById('mensagem-erro');
+
+      if (erro === 'credenciais') {
+        mensagemDiv.textContent = '❌ E-mail ou senha incorretos!';
+        mensagemDiv.style.display = 'block';
+      } else if (erro === 'nao_encontrado') {
+        mensagemDiv.textContent = '❌ Usuário não encontrado. Faça seu cadastro primeiro!';
+        mensagemDiv.style.display = 'block';
+      }
+    });
+  </script>
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  background-color: #A9B79E;
+  color: #F7F6F1;
+  padding: 30px;
+  text-align: center;
+  align-items: center;
+}
+
+nav {
+  padding: 20px;
+}
+
+main {
+  background-color: #F5EDE0;
+  color: black;
+  padding: 60px 30px;
+}
+
+
+footer {
+  background-color: #8B6B4F;
+  color: white;
+  padding: 40px;
+}
+
+footer .container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+
+footer a {
+  margin-right: 10px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  align-items: center;
+  /* 3 colunas de largura igual */
+  /* Espaçamento entre itens */
+}
+
+.item {
+  background-color: #A9B79E;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  align-items: center;
+}
+
+h2 {
+  font-size: 20px;
+  font-style: italic;
+  text-align: center;
+  align-items: center;
+}
+
+.item2 {
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: brown;
+}
+
+
+.bg-natural {
+  background-color: #F7F6F1 !important;
+  /* branco esverdeado suave, natural */
+}
+
+.navbar .nav-link {
+  color: #4C5B4D !important;
+  /* verde musgo elegante */
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #7B8C72 !important;
+  /* verde sálvia no hover 🌱 */
+}
+
+.navbar-brand {
+  color: #4C5B4D !important;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+  color: #6C7D68 !important;
+}
+
+.btn-outline-success {
+  border-color: #A9B79E;
+  color: #4C5B4D;
+}
+
+.btn-outline-success:hover {
+  background-color: #A9B79E;
+  color: white;
+  border-color: #A9B79E;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+  /* deixa as setas mais próximas da imagem */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+  /* fundinho dark básico */
+  border-radius: 50%;
+  /* formato redondinho, bem fashion */
+  padding: 10px;
+}
+
+.carousel-control-prev {
+  left: 15px;
+  /* aproxima a seta da imagem */
+}
+
+.carousel-control-next {
+  right: 15px;
+  /* idem, pro outro lado */
+}
+
+.sobre-loja {
+  background: linear-gradient(135deg, #fff2b1f8, #ffe7c1);
+  border-radius: 20px;
+  max-width: 800px;
+  margin: 40px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-loja h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: #658b50;
+  margin-bottom: 15px;
+}
+
+.sobre-loja p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.7;
+}

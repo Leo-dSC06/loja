@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" lang="pt-br">
+  <title>Home - Loja do Leleco</title>
+  <link rel="stylesheet" type="text/CSS" href="../Leleco/estilo.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-..." crossorigin="anonymous">
+</head>
+
+<body>
+
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="item">
+
+      </div>
+      <div class="item">
+        <h2>Loja do Leleco</h2>
+      </div>
+      <div class="item">
+
+      </div>
+    </div>
+  </header>
+
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-light bg-">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+        aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="sobre.html">Sobre nós</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="produtos.html" onclick="verificarAcessoProdutos(event)">Produtos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Leleco/carrinho.html">
+              🛒 Carrinho (<span id="cart-count">0</span>)
+            </a>
+          </li>
+        </ul>
+
+        <!-- Área de Login/Usuário (dinâmica) -->
+        <div class="d-flex align-items-center" id="navbar-user-area">
+          <!-- Conteúdo gerado por JavaScript -->
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!--Carrossel-->
+  <main>
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel"
+      style="max-height:500px; overflow:hidden;">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../Leleco/img/pexels-pixabay-60594.jpg" class="d-block mx-auto img-fluid" style="max-height:500px;">
+        </div>
+        <div class="carousel-item">
+          <img src="../Leleco/img/pexels-shkrabaanthony-6219114.jpg" class="d-block mx-auto img-fluid"
+            style="max-height:500px;">
+        </div>
+        <div class="carousel-item">
+          <img src="../Leleco/img/pexels-vlada-karpovich-7902913.jpg" class="d-block mx-auto img-fluid"
+            style="max-height:500px;">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- Mensagem de Boas-vindas para Usuário Logado -->
+    <div id="mensagem-usuario" class="text-center p-3" style="display: none; background-color: #d4edda; color: #155724;">
+      <!-- Gerado por JavaScript -->
+    </div>
+
+    <section class="sobre-loja text-center p-4" id="sobre">
+      <h2>Por que comprar na nossa loja?</h2>
+      <p>
+        Aqui, acreditamos que é possível ter estilo e consciência ao mesmo tempo.
+        Somos uma loja <strong>eco-friendly</strong>, comprometida com o cuidado ao meio ambiente
+        e com o uso de <strong>materiais reciclados</strong> em nossos produtos e embalagens.
+        Cada compra é um gesto que contribui para um futuro mais sustentável, responsável
+        e cheio de propósito.
+        Escolher a nossa loja é escolher fazer a diferença — com amor, qualidade e respeito à natureza.
+      </p>
+    </section>
+
+    <!-- Seção exclusiva para visitantes -->
+    <section id="secao-visitante" class="text-center p-4" style="background-color: #fff3cd; display: none;">
+      <h3>🎁 Faça parte da nossa comunidade!</h3>
+      <p>Cadastre-se agora e tenha acesso a ofertas exclusivas, frete grátis em sua primeira compra e muito mais!</p>
+      <a href="../Leleco/cadastro.html" class="btn btn-success btn-lg me-2">Criar Conta</a>
+      <a href="../Leleco/login.html" class="btn btn-outline-success btn-lg">Já tenho conta</a>
+    </section>
+
+    <!-- Seção exclusiva para usuários logados -->
+    <section id="secao-usuario" class="text-center p-4" style="background-color: #e7f3ff; display: none;">
+      <h3>✨ Bem-vindo de volta!</h3>
+      <p>Confira nossas novidades e aproveite seus benefícios exclusivos como membro!</p>
+      <a href="../Leleco/produtos.html" class="btn btn-success btn-lg me-2">Ver Produtos</a>
+      <a href="#" class="btn btn-outline-success btn-lg">Meus Pedidos</a>
+    </section>
+
+  </main>
+  <!--Rodapé-->
+  <footer>
+    <div class="container">
+      <div class="item2">
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          <li><a href="faq.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px;">FAQ</a>
+          </li>
+          <li><a href="contato.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px">Contato</a>
+          </li>
+          <li><a href="politicas.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px">Políticas de Troca</a></li>
+        </ul>
+      </div>
+
+      <!--Redes Sociais-->
+      <div class="item2">
+        <h2>Siga-nos nas redes sociais: </h2>
+        <a href="https://www.facebook.com/"><img src="../Leleco/img/facebook.svg" width="40px"
+            height="40px"></a>
+        <a href="https://www.instagram.com/"><img src="../Leleco/img/instagram.svg" width="40px"
+            height="40px"></a>
+        <a href="https://www.linkedin.com"><img src="../Leleco/img/linkedin.svg" width="40px" height="40px"></a>
+        <br>
+        <br>
+        <br>
+        <br>
+        <small>&copy; 2026. Todos os direitos reservados</small>
+      </div>
+
+      <!--Mapa-->
+      <div class="item2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61521.233999172386!2d143.54330074783675!3d-30.842596135255796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6afba9a0ec06b223%3A0x89b8a6df7f2a343e!2sParoo-Darling%20National%20Park!5e0!3m2!1sen!2sbr!4v1760017071873!5m2!1sen!2sbr"
+          width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!--Scripts Bootstap-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <!-- Sistema de Login/Logout -->
+  <script>
+    // Função para fazer logout
+    function logout() {
+      if (confirm('Deseja realmente sair?')) {
+        localStorage.removeItem('usuarioLogado');
+        window.location.reload();
+      }
+    }
+
+    // Função para verificar acesso aos produtos
+    function verificarAcessoProdutos(event) {
+      const usuarioLogado = localStorage.getItem('usuarioLogado');
+      
+      if (!usuarioLogado) {
+        event.preventDefault(); // Impede navegação
+        alert('❌ Você precisa fazer login ou criar uma conta para ver nossos produtos!');
+        window.location.href = '../Leleco/login.html';
+      }
+      // Se estiver logado, permite navegação normal
+    }
+
+    // Verificar se usuário está logado
+    window.addEventListener('DOMContentLoaded', function() {
+      const usuarioLogado = localStorage.getItem('usuarioLogado');
+      const navbarUserArea = document.getElementById('navbar-user-area');
+      const mensagemUsuario = document.getElementById('mensagem-usuario');
+      const secaoVisitante = document.getElementById('secao-visitante');
+      const secaoUsuario = document.getElementById('secao-usuario');
+
+      if (usuarioLogado) {
+        // USUÁRIO LOGADO
+        const usuario = JSON.parse(usuarioLogado);
+        
+        // Navbar - Mostrar nome e botão sair
+        navbarUserArea.innerHTML = `
+          <span class="me-3" style="color: #658b50; font-weight: 500;">
+            👤 Olá, ${usuario.nome}!
+          </span>
+          <button onclick="logout()" class="btn btn-outline-danger btn-sm">Sair</button>
+        `;
+
+        // Mensagem de boas-vindas
+        mensagemUsuario.innerHTML = `
+          <strong>🎉 Bem-vindo de volta, ${usuario.nome}!</strong> 
+          Aproveite nossas ofertas exclusivas para membros.
+        `;
+        mensagemUsuario.style.display = 'block';
+
+        // Mostrar seção de usuário
+        secaoUsuario.style.display = 'block';
+        secaoVisitante.style.display = 'none';
+
+      } else {
+        // VISITANTE (não logado)
+        
+        // Navbar - Mostrar botões de login e cadastro
+        navbarUserArea.innerHTML = `
+          <a href="../Leleco/login.html" class="btn btn-outline-success btn-sm me-2">Entrar</a>
+          <a href="../Leleco/cadastro.html" class="btn btn-success btn-sm">Cadastrar</a>
+        `;
+
+        // Mostrar seção de visitante
+        secaoVisitante.style.display = 'block';
+        secaoUsuario.style.display = 'none';
+        mensagemUsuario.style.display = 'none';
+      }
+    });
+  </script>
+
+  <script src="../Leleco/carrinho.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      updateCartCount();
+    });
+  </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" lang="pt-br">
+  <title>Contato - Loja do Leleco</title>
+  <link rel="stylesheet" type="text/CSS" href="../Leleco/estilo.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-..." crossorigin="anonymous">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="item">
+        <img src="../Leleco/img/golem.png" width="140px" height="140px">
+      </div>
+      <div class="item">
+        <h2>Loja do Leleco</h2>
+      </div>
+      <div class="item">
+      </div>
+    </div>
+  </header>
+
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-light bg-">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+        aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="../Leleco/index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Leleco/sobre.html">Sobre nós</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Leleco/produtos.html">Produtos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../Leleco/carrinho.html">
+              🛒 Carrinho (<span id="cart-count">0</span>)
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--Conteúdo Principal-->
+  <main id="mainCadastro">
+    <h1>📞 Fale Conosco</h1>
+    
+    <div style="max-width: 800px; margin: 0 auto;">
+      
+      <!-- Informações de Contato -->
+      <div class="row mb-4">
+        <div class="col-md-4 text-center p-3">
+          <div style="background-color: #f8f9fa; padding: 20px; border-radius: 10px; height: 100%;">
+            <h4>📧 E-mail</h4>
+            <p><a href="mailto:contato@lojadoleleco.com.br">contato@lojadoleleco.com.br</a></p>
+          </div>
+        </div>
+        <div class="col-md-4 text-center p-3">
+          <div style="background-color: #f8f9fa; padding: 20px; border-radius: 10px; height: 100%;">
+            <h4>📱 WhatsApp</h4>
+            <p><a href="https://wa.me/5551999999999" target="_blank">(51) 99999-9999</a></p>
+          </div>
+        </div>
+        <div class="col-md-4 text-center p-3">
+          <div style="background-color: #f8f9fa; padding: 20px; border-radius: 10px; height: 100%;">
+            <h4>⏰ Horário</h4>
+            <p>Seg-Sex: 9h às 18h<br>Sáb: 9h às 13h</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário de Contato -->
+      <h3 class="mb-4">Envie sua mensagem:</h3>
+      
+      <form class="row g-3" id="formContato">
+        
+        <div class="col-md-6">
+          <label for="nome" class="form-label">Nome completo: *</label>
+          <input type="text" class="form-control" id="nome" name="nome" required>
+        </div>
+
+        <div class="col-md-6">
+          <label for="email" class="form-label">E-mail: *</label>
+          <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+
+        <div class="col-md-6">
+          <label for="telefone" class="form-label">Telefone:</label>
+          <input type="tel" class="form-control" id="telefone" name="telefone" placeholder="(51) 99999-9999">
+        </div>
+
+        <div class="col-md-6">
+          <label for="assunto" class="form-label">Assunto: *</label>
+          <select id="assunto" name="assunto" class="form-select" required>
+            <option value="">Selecione...</option>
+            <option value="duvida">Dúvida sobre produto</option>
+            <option value="pedido">Acompanhamento de pedido</option>
+            <option value="troca">Troca ou devolução</option>
+            <option value="sugestao">Sugestão</option>
+            <option value="reclamacao">Reclamação</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+
+        <div class="col-12">
+          <label for="mensagem" class="form-label">Mensagem: *</label>
+          <textarea class="form-control" id="mensagem" name="mensagem" rows="6" required 
+            placeholder="Digite sua mensagem aqui..."></textarea>
+        </div>
+
+        <div class="col-12">
+          <button type="submit" class="btn btn-success btn-lg w-100">Enviar Mensagem</button>
+        </div>
+
+      </form>
+
+      <div id="mensagem-sucesso" class="alert alert-success mt-4" style="display: none;">
+        ✅ Mensagem enviada com sucesso! Retornaremos em breve.
+      </div>
+
+    </div>
+
+  </main>
+
+  <!--Rodapé-->
+  <footer>
+    <div class="container">
+      <div class="item2">
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          <li><a href="../Leleco/faq.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px;">FAQ</a>
+          </li>
+          <li><a href="../Leleco/contato.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px">Contato</a>
+          </li>
+          <li><a href="../Leleco/politicas.html"
+              style="text-decoration: none; display: block; text-align: left; color: white; font-size: 20px">Políticas de Troca</a></li>
+        </ul>
+      </div>
+
+      <!--Redes Sociais-->
+      <div class="item2">
+        <h2>Siga-nos nas redes sociais: </h2>
+        <a href="https://www.facebook.com"><img src="../Leleco/img/facebook.svg"
+            width="40px" height="40px"></a>
+        <a href="https://www.instagram.com"><img src="../Leleco/img/instagram.svg" width="40px"
+            height="40px"></a>
+        <a href="https://www.linkedin.com"><img src="../Leleco/img/linkedin.svg" width="40px" height="40px"></a>
+        <br>
+        <br>
+        <br>
+        <br>
+        <small>&copy; 2026. Todos os direitos reservados</small>
+      </div>
+
+      <!--Mapa-->
+      <div class="item2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61521.233999172386!2d143.54330074783675!3d-30.842596135255796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6afba9a0ec06b223%3A0x89b8a6df7f2a343e!2sParoo-Darling%20National%20Park!5e0!3m2!1sen!2sbr!4v1760017071873!5m2!1sen!2sbr"
+          width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <!--Scripts Bootstrap-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <script>
+    // Validação e envio do formulário
+    document.getElementById('formContato').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Aqui dá pra adicionar o envio para PHP depois
+      // Por enquanto vou apenas simular o envio
+      
+      const mensagemSucesso = document.getElementById('mensagem-sucesso');
+      mensagemSucesso.style.display = 'block';
+      
+      // Limpar formulário
+      this.reset();
+      
+      // Scroll para a mensagem
+      mensagemSucesso.scrollIntoView({ behavior: 'smooth' });
+      
+      // Esconder mensagem após 5 segundos
+      setTimeout(function() {
+        mensagemSucesso.style.display = 'none';
+      }, 5000);
+    });
+  </script>
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <script src="../Leleco/carrinho.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      updateCartCount();
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f6efe6;
+    color: #333;
+}
+
+main {
+    max-width: 900px;   /* ISSO AQUI MUDA TUDO */
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #8b0000;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #000;
+    font-size: 1.2rem;
+}
+
+p {
+    line-height: 1.6;
+    margin-top: 10px;
+    text-align: justify;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 6px;
+}
